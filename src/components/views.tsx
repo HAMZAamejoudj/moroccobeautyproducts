@@ -48,7 +48,7 @@ function Toc({ r, title, faqTitle }: { r: Rendered; title: string; faqTitle?: st
   );
 }
 function ProductGrid({ l, slugs }: { l: Locale; slugs: string[] }) {
-  return <ul className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 sm:gap-y-12 lg:grid-cols-4">{slugs.map((s) => <li key={s}><ProductCard p={find(s)} l={l} /></li>)}</ul>;
+  return <ul className="grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 sm:gap-y-12 lg:grid-cols-4">{slugs.map((s) => <li key={s}><ProductCard p={find(s)} l={l} heading="p" /></li>)}</ul>;
 }
 function ArticleCard({ a, l, big }: { a: Article; l: Locale; big?: boolean }) {
   const e = article(l, a.slug);
@@ -87,11 +87,11 @@ function QuoteBand({ l, slug }: { l: Locale; slug?: string }) {
         <h2 className="h-lg max-w-xl">{t.home.cTitle}</h2>
         <p className="mt-4 max-w-lg text-lg text-white/90">{t.home.cText}</p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
-          <a href={slug ? contactUrl(l, slug, "quote") : href(l, "contact")} className="btn btn-light">{t.cta.quote}</a>
+          <a href={slug ? contactUrl(l, slug, "quote") : href(l, "contact")} rel={slug ? "nofollow" : undefined} className="btn btn-light">{t.cta.quote}</a>
           <a href={`https://wa.me/${site.whatsapp}`} rel="noopener" className="inline-flex min-h-12 items-center font-semibold underline">WhatsApp&nbsp;<span dir="ltr">{site.phoneDisplay}</span></a>
         </div>
       </div>
-      <div className="relative min-h-64 lg:min-h-0"><Photo l={l} id="hero-nila" alt="" className="absolute inset-0 h-full w-full object-cover" /></div>
+      <div className="relative min-h-64 lg:min-h-0"><Photo l={l} id="hero-nila" className="absolute inset-0 h-full w-full object-cover" /></div>
     </section>
   );
 }
@@ -118,7 +118,7 @@ export function Home({ l }: { l: Locale }) {
           </dl>
         </div>
         <div className="hero-tiles">
-          {heroTiles.map(([img, slug, n], i) => <a key={img} href={href(l, slug)} className="hero-tile"><Photo l={l} id={img} alt="" eager sizes={i ? "(min-width: 64rem) 28vw, 60vw" : "(min-width: 64rem) 44vw, 100vw"} /><span>{h.strip[n]}</span></a>)}
+          {heroTiles.map(([img, slug, n], i) => <a key={img} href={href(l, slug)} className="hero-tile"><Photo l={l} id={img} alt={h.strip[n]} eager sizes={i ? "(min-width: 64rem) 28vw, 60vw" : "(min-width: 64rem) 44vw, 100vw"} /><span>{h.strip[n]}</span></a>)}
         </div>
       </section>
 
@@ -149,7 +149,7 @@ export function Home({ l }: { l: Locale }) {
               return (
                 <li key={c} className="border-b border-line">
                   <a href={href(l, to)} className="group flex items-center gap-5 py-4 no-underline">
-                    <Photo l={l} id={catImages[c]} alt="" className="size-20 shrink-0 object-cover" sizes="80px" />
+                    <Photo l={l} id={catImages[c]} alt={t.cats[c][0]} className="size-20 shrink-0 object-cover" sizes="80px" />
                     <span className="flex-1"><span className="h-md block font-display group-hover:underline group-hover:decoration-1">{t.cats[c][0]}</span><span className="block text-soft">{t.cats[c][1]}</span></span>
                     <span className="text-soft tabular-nums">{n}</span>
                   </a>
@@ -180,7 +180,7 @@ export function Home({ l }: { l: Locale }) {
       <Band tone="stone">
         <h2 className="h-lg max-w-2xl">{h.wsTitle}</h2>
         <ol className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {h.ws.map(([a, b], i) => <li key={a} className="border-t-2 border-ink pt-5"><span className="font-display text-4xl text-nila" aria-hidden>{(i + 1).toLocaleString("en")}</span><h3 className="h-md mt-3">{a}</h3><p className="mt-2 text-soft">{b}</p></li>)}
+          {h.ws.map(([a, b], i) => <li key={a} className="border-t-2 border-ink pt-5"><span className="font-display text-4xl text-nila" aria-hidden>{(i + 1).toLocaleString("en")}</span><p className="font-display h-md mt-3">{a}</p><p className="mt-2 text-soft">{b}</p></li>)}
         </ol>
       </Band>
 
@@ -189,7 +189,7 @@ export function Home({ l }: { l: Locale }) {
         <div className="px-5 py-16 md:px-10 lg:py-24 lg:pe-[max(2.5rem,calc((100vw-84rem)/2+2.5rem))] lg:ps-16">
           <h2 className="h-lg">{h.plTitle}</h2><p className="mt-4 max-w-lg text-lg">{h.plText}</p>
           <ol className="mt-8 border-t border-ink">{h.plSteps.map((s, i) => <li key={s} className="flex gap-5 border-b border-line py-3.5 text-lg"><span className="w-5 text-nila tabular-nums" aria-hidden>{i + 1}</span>{s}</li>)}</ol>
-          <div className="mt-8 flex flex-wrap items-center gap-6"><a href={`${href(l, "contact")}?topic=private`} className="btn btn-main">{t.cta.private}</a><a href={href(l, "private-label")} className="link">{h.plLink}</a></div>
+          <div className="mt-8 flex flex-wrap items-center gap-6"><a href={`${href(l, "contact")}?topic=private`} rel="nofollow" className="btn btn-main">{t.cta.private}</a><a href={href(l, "private-label")} className="link">{h.plLink}</a></div>
         </div>
       </section>
 
@@ -208,7 +208,7 @@ export function Home({ l }: { l: Locale }) {
         <div className="mb-10 flex flex-wrap items-end justify-between gap-6"><div><h2 className="h-lg">{h.eduTitle}</h2><p className="mt-3 max-w-lg text-soft">{h.eduLead}</p></div><p className="flex gap-6"><a href={href(l, BENEFITS_HUB)} className="link">{h.eduBenefits}</a><a href={href(l, "blog")} className="link">{h.eduBlog}</a></p></div>
         <div className="grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
           <ArticleCard a={articles.find((a) => a.slug === "argan-oil-and-the-importance-of-the-argan-tree-in-morocco")!} l={l} big />
-          <ul className="border-t border-ink">{benefits.slice(0, 6).map((b) => { const e = benefit(l, b.slug); return <li key={b.slug} className="border-b border-line"><a href={href(l, b.slug)} className="group block py-4 no-underline"><h3 className="h-md group-hover:underline group-hover:decoration-1">{e.name}</h3><p className="text-soft">{e.summary}</p></a></li>; })}</ul>
+          <ul className="border-t border-ink">{benefits.slice(0, 6).map((b) => { const e = benefit(l, b.slug); return <li key={b.slug} className="border-b border-line"><a href={href(l, b.slug)} className="group block py-4 no-underline"><p className="font-display h-md group-hover:underline group-hover:decoration-1">{e.name}</p><p className="text-soft">{e.summary}</p></a></li>; })}</ul>
         </div>
       </Band>
 
@@ -273,8 +273,8 @@ export function ProductView({ l, p }: { l: Locale; p: Product }) {
             ))}
           </dl>
           {p.inci && <p className="mt-2 text-sm text-soft">{x.inciNote}</p>}
-          <div className="mt-7 flex flex-wrap gap-3"><a href={contactUrl(l, p.slug, "quote")} className="btn btn-main">{t.cta.quote}</a><a href={contactUrl(l, p.slug, "sample")} className="btn btn-line">{t.cta.sample}</a></div>
-          <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2"><a href={contactUrl(l, p.slug, "info")} className="link">{t.cta.info}</a><a href={contactUrl(l, p.slug, "private")} className="link">{t.cta.private}</a></p>
+          <div className="mt-7 flex flex-wrap gap-3"><a href={contactUrl(l, p.slug, "quote")} rel="nofollow" className="btn btn-main">{t.cta.quote}</a><a href={contactUrl(l, p.slug, "sample")} rel="nofollow" className="btn btn-line">{t.cta.sample}</a></div>
+          <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2"><a href={contactUrl(l, p.slug, "info")} rel="nofollow" className="link">{t.cta.info}</a><a href={contactUrl(l, p.slug, "private")} rel="nofollow" className="link">{t.cta.private}</a></p>
         </div>
       </section>
       <div className="wrap grid gap-12 pb-20 *:min-w-0 lg:grid-cols-[1fr_17rem] lg:gap-20">

@@ -33,7 +33,7 @@ export function Specimen({ p, l, large }: { p: Product; l: Locale; large?: boole
   );
 }
 
-export function ProductCard({ p, l, heading: H = "h3" }: { p: Product; l: Locale; heading?: "h2" | "h3" }) {
+export function ProductCard({ p, l, heading: H = "h3" }: { p: Product; l: Locale; heading?: "h2" | "h3" | "p" }) {
   const e = product(l, p.slug);
   return (
     <a href={href(l, p.slug)} className="card group flex h-full flex-col no-underline">
@@ -42,7 +42,7 @@ export function ProductCard({ p, l, heading: H = "h3" }: { p: Product; l: Locale
         {p.img ? <Photo l={l} id={p.img} className="h-full w-full object-cover" sizes="(min-width: 64rem) 40vw, 90vw" /> : <Specimen p={p} l={l} />}
       </span>
       <span className="swatch" style={{ "--tone": p.tone } as React.CSSProperties} aria-hidden />
-      <H className="h-md mt-4 group-hover:underline group-hover:decoration-1">{e.name}</H>
+      <H className={`h-md mt-4 group-hover:underline group-hover:decoration-1 ${H === "p" ? "font-display" : ""}`}>{e.name}</H>
       <span className="mt-1.5 text-[0.98rem] leading-normal text-soft">{e.summary}</span>
     </a>
   );

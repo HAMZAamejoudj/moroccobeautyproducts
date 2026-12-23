@@ -419,7 +419,6 @@ export function Contact({ l }: { l: Locale }) {
             {row(c.emailL, <a className="link break-all" href={`mailto:${site.email}`}>{site.email}</a>)}
             {row(c.address, <address className="not-italic" dir="ltr">{site.name}<br />{site.address.street}<br />{site.address.postal} {site.address.city}, {({ en: "Morocco", fr: "Maroc", ar: "Morocco" })[l]}</address>)}
             {row(c.hours, c.hoursV)}
-            {row(c.plant, c.plantV)}
             {row(c.social, <span className="flex flex-wrap gap-x-4 gap-y-1">{site.social.map(([n, u]) => <a key={n} className="link" href={u} rel="noopener">{n}</a>)}</span>)}
           </dl>
           <h2 className="h-md mt-10">{c.visitTitle}</h2><p className="mt-2 text-soft">{c.visitText}</p>

@@ -1,0 +1,502 @@
+{
+ "dir": "ltr",
+ "langName": "English",
+ "skip": "Skip to content",
+ "menu": "Menu",
+ "close": "Close",
+ "homeLabel": "Home",
+ "language": "Language",
+ "nav": {
+  "products": "Products",
+  "benefits": "Benefits",
+  "privateLabel": "Private Label",
+  "about": "About Us",
+  "blog": "Blog",
+  "contact": "Contact",
+  "quote": "Request a Quote",
+  "allProducts": "See the full catalogue",
+  "megaNote": "Raw materials, hammam products and finished cosmetics, quoted by quantity and destination."
+ },
+ "cats": {
+  "oils": [
+   "Natural Oils",
+   "Pressed seed, kernel and fruit oils for skin and hair."
+  ],
+  "essential": [
+   "Essential Oils",
+   "Aromatic oils for perfumery, soap and massage."
+  ],
+  "powders": [
+   "Beauty Powders",
+   "Clay, leaves and colour for masks and hair."
+  ],
+  "hammam": [
+   "Hammam Products",
+   "Beldi soaps, gloves and terracotta stones."
+  ],
+  "hydrosols": [
+   "Hydrosols",
+   "Floral water for toners and masks."
+  ],
+  "finished": [
+   "Finished Cosmetic Products",
+   "Ready to fill or ready to label."
+  ],
+  "culinary": [
+   "Culinary Oils",
+   "Roasted argan oil for food use."
+  ]
+ },
+ "blogCats": {
+  "argan": [
+   "Argan oil",
+   "Articles on argan oil: the tree, the oil, its composition and its use on hair and skin."
+  ],
+  "powders": [
+   "Powders and clay",
+   "Articles on nila, aker fassi, sidr, tbrima and ghassoul: composition, recipes and precautions."
+  ],
+  "hammam": [
+   "Hammam ritual",
+   "Articles on black soap, the kessa glove and terracotta stones, for home and spa use."
+  ],
+  "oils": [
+   "Prickly pear and oils",
+   "Articles on prickly pear seed oil, from pressing to a daily routine."
+  ],
+  "business": [
+   "Buying and private label",
+   "Articles for buyers: choosing suppliers, private label, wholesale orders and company questions."
+  ]
+ },
+ "cta": {
+  "quote": "Request Wholesale Quote",
+  "info": "Request Product Information",
+  "sample": "Request Sample",
+  "private": "Discuss Private Label",
+  "sales": "Contact Sales",
+  "view": "View product",
+  "read": "Read",
+  "readGuide": "Read the guide",
+  "all": "All"
+ },
+ "product": {
+  "facts": "At a glance",
+  "botanical": "Botanical name",
+  "inci": "INCI name",
+  "origin": "Origin",
+  "method": "Method",
+  "form": "Form",
+  "category": "Category",
+  "packs": "Packaging listed",
+  "buying": "Buying this product",
+  "buyingText": "Prices depend on quantity, grade and destination, so we quote each request. Tell us the amount you need, the country of delivery and the documents your team expects.",
+  "packsText": "Sizes from our records. Other sizes can be discussed.",
+  "sampleTitle": "Samples",
+  "sampleText": "Test quantities are free for professional buyers. New clients pay the courier, and we deduct it from the first order.",
+  "plTitle": "Private label",
+  "plText": "This product can be discussed as a private label project, with your container and label.",
+  "docTitle": "Documents",
+  "docText": "Ask for the certificate of analysis, the safety data sheet and the INCI declaration of the current lot. Certificates are confirmed product by product.",
+  "storeTitle": "Storage",
+  "related": "Goes well with",
+  "learn": "Learn more",
+  "inciNote": "Reference name. Confirm it on the data sheet of your lot.",
+  "noPhoto": "Photograph to come",
+  "contents": "On this page",
+  "onRequest": "Confirmed with your quotation",
+  "faq": "FAQ"
+ },
+ "values": {
+  "cold": "Cold-pressed",
+  "roastCold": "Pressed from roasted kernels",
+  "steam": "Steam distillation",
+  "expressed": "Cold expression of the peel",
+  "milled": "Dried, milled and sieved",
+  "saponified": "Traditional saponification of olive oil and olives",
+  "distWater": "Distillation of rose petals (to be confirmed per lot)",
+  "ready": "Ready-mixed cosmetic",
+  "macerate": "Maceration in a carrier oil (carrier to be confirmed)",
+  "handmade": "Sewn or shaped by hand",
+  "washed": "Washed, sun-dried, milled",
+  "morocco": "Morocco",
+  "moroccoSW": "South-west Morocco",
+  "moulouya": "Moulouya valley, Morocco",
+  "ask": "Ask for the origin of the current lot",
+  "moroccoMade": "Made in Morocco",
+  "italy": "Italy (as named; ask for proof)",
+  "liquid": "Liquid oil",
+  "powder": "Fine powder",
+  "powderStone": "Powder or stone",
+  "paste": "Soft paste",
+  "water": "Liquid",
+  "object": "Accessories",
+  "various": "Various",
+  "bulkAsk": "Bulk quantity on request",
+  "kg5": "From 5 kg",
+  "litre1": "From 1 L"
+ },
+ "storage": {
+  "oil": "Closed, cool and dark, away from heat. Use opened containers first.",
+  "powder": "Dry, sealed and out of the light. Always use a dry scoop.",
+  "soap": "Closed container at room temperature. Keep water out.",
+  "water": "Cool and dark. Once opened, use quickly.",
+  "eo": "Cool, dark, full and tightly closed, away from flames.",
+  "object": "Dry and ventilated."
+ },
+ "catalog": {
+  "t": "Moroccan Cosmetic Wholesale | Oils, Soaps, Clay and Powders Catalogue",
+  "h": "Moroccan Cosmetics Wholesale Catalogue",
+  "d": "The complete catalogue: Moroccan oils, essential oils, powders, black soaps, rose water and finished cosmetics, in bulk or private label.",
+  "intro": "Every product we supply, from a one-litre bottle of prickly pear seed oil to a pallet of black soap. Filter by family, open a page, then ask for a quotation.",
+  "filter": "Filter by family",
+  "search": "Search products",
+  "none": "No product matches. Try another word, or ask us.",
+  "count": "products"
+ },
+ "blog": {
+  "t": "Moroccan Beauty Blog: Guides and Tips",
+  "h": "The Moroccan beauty journal",
+  "d": "Guides to Moroccan beauty ingredients, hammam rituals, private label and wholesale buying, rewritten with care for the evidence.",
+  "featured": "Featured",
+  "allArticles": "All articles",
+  "search": "Search articles",
+  "none": "No article matches this search.",
+  "page": "Page",
+  "prev": "Previous",
+  "next": "Next",
+  "related": "Related articles",
+  "contents": "In this article",
+  "productsTitle": "Products mentioned",
+  "category": "Topics",
+  "of": "of",
+  "results": "results"
+ },
+ "benefitsHub": {
+  "intro": "What does each Moroccan ingredient really do? These guides explain use, limits and vocabulary. They are written for people who use the products and for brands who must describe them truthfully.",
+  "note": "Cosmetic ingredients clean, soften, perfume or colour. They do not treat disease. Where our older pages said more than that, we have corrected them.",
+  "productLink": "See the product"
+ },
+ "guides": {
+  "note": "This guide is also part of our journal."
+ },
+ "home": {
+  "t": "Organic Moroccan Beauty Products Wholesale | Argan & Ghassoul",
+  "d": "Wholesale Moroccan beauty products: argan oil, prickly pear oil, black soap, ghassoul clay, rose water and private label, shipped worldwide.",
+  "h": "Moroccan beauty products wholesale supplier",
+  "lead": "Oils, black soap, clay and colour powders from Morocco, in bulk or under your own label.",
+  "cta2": "Browse the catalogue",
+  "strip": [
+   "Nila",
+   "Aker fassi",
+   "Sidr",
+   "Argan",
+   "Rose",
+   "Black soap"
+  ],
+  "catTitle": "Seven families, one supplier",
+  "catLead": "Order a single drum, or combine soap, clay and oil in the same shipment.",
+  "catBody": "Every raw material is sourced directly from Marrakech and Souss-Massa cooperatives, packed to order for spas, formulators and private-label brands, and shipped worldwide with full export paperwork.",
+  "catSpecs": [
+   [
+    "Consolidation",
+    "Mix oils, powders, hydrosols and hammam paste on one pallet or container"
+   ],
+   [
+    "Bulk packaging",
+    "250 ml to 200 L drums for liquids; 5 kg to 25 kg pails and bags for solids"
+   ],
+   [
+    "Documentation",
+    "COA, MSDS and origin certificates prepared for each batch"
+   ]
+  ],
+  "featTitle": "What buyers ask for first",
+  "originTitle": "Grown, dug and pressed in Morocco",
+  "originText": [
+   "Argan trees grow in the south-west. Ghassoul is dug in the Moulouya valley. Damask roses flower south of the High Atlas. Beldi soap needs olives, and olives grow almost everywhere.",
+   "We work with producers and cooperatives, then prepare the goods in Morocco for export. Not everything in the catalogue is Moroccan: jojoba and some essential oils come from elsewhere, and their pages say so."
+  ],
+  "originLink": "About the company",
+  "originCap": "Sorting argan nuts in a cooperative",
+  "wsTitle": "How a wholesale order works",
+  "ws": [
+   [
+    "Tell us what you need",
+    "Product, quantity, country and documents. The form prepares the message for you."
+   ],
+   [
+    "Test a sample",
+    "The product is free. New clients pay the courier, which we deduct from the first order."
+   ],
+   [
+    "Check the documents",
+    "Analysis, safety sheet and INCI for the lot, as available."
+   ],
+   [
+    "Approve the quotation",
+    "Price, Incoterm, minimum quantity and preparation time in writing."
+   ]
+  ],
+  "plTitle": "Your label on Moroccan products",
+  "plText": "Choose a product, a container and a label. We fill, check and ship. Start-ups, spas and established brands use the same five steps.",
+  "plSteps": [
+   "Product selection",
+   "Customisation",
+   "Branding and production",
+   "Quality control",
+   "International shipping"
+  ],
+  "plLink": "How private label works",
+  "qTitle": "Documents before adjectives",
+  "qText": "We show no certification logos on this website. A certificate covers a product, a site and a period, so we discuss it with you for the exact item you are buying.",
+  "qLink": "Our quality control",
+  "indTitle": "Who buys from us",
+  "ind": [
+   [
+    "Cosmetic brands",
+    "A finished range or one hero ingredient."
+   ],
+   [
+    "Importers and distributors",
+    "Mixed pallets with export papers."
+   ],
+   [
+    "Spas and hammams",
+    "Pails for treatment rooms, jars for reception."
+   ],
+   [
+    "Retailers",
+    "Shelf-ready products with your label."
+   ],
+   [
+    "Formulators",
+    "Raw materials with technical data."
+   ]
+  ],
+  "eduTitle": "Learn before you buy",
+  "eduLead": "Plain guides to what each ingredient does, and what it does not.",
+  "eduBlog": "All articles",
+  "eduBenefits": "All benefit guides",
+  "expTitle": "Leaving Morocco by courier, air or sea",
+  "expText": "Samples travel by courier. Larger orders leave from Casablanca, Tanger Med or Agadir. You receive photographs of the packed goods on request, along with the export papers.",
+  "expLink": "Delivery information",
+  "cTitle": "Tell us what you would like to make",
+  "cText": "Send the product, the quantity and the country. A person in Marrakech will answer you.",
+  "facts": [
+   [
+    "From 5 L",
+    "of argan oil"
+   ],
+   [
+    "Free samples",
+    "new clients pay the courier"
+   ],
+   [
+    "3 ports",
+    "Casablanca, Tanger Med, Agadir"
+   ]
+  ]
+ },
+ "contact": {
+  "t": "Contact | Wholesale Moroccan Beauty Products",
+  "h": "Contact our wholesale and private label team",
+  "d": "Contact Morocco Beauty Products in Marrakech for wholesale quotations, samples and private label. WhatsApp, phone, e-mail, address and enquiry form.",
+  "intro": "Fill in the form and choose how to send it. You can also write or call directly.",
+  "formTitle": "Prepare your enquiry",
+  "how": "Submit your enquiry directly to our export team, or open it in WhatsApp.",
+  "name": "Name",
+  "company": "Company",
+  "country": "Country",
+  "email": "E-mail",
+  "product": "Product",
+  "choose": "Choose a product",
+  "several": "Several products",
+  "other": "Other",
+  "qty": "Quantity",
+  "qtyHint": "For example 25 L, 50 kg or 300 jars",
+  "needs": "Supply requirements",
+  "needsHint": "Grade, documents, date, delivery terms",
+  "pl": "Private label requirements",
+  "plHint": "Container, label, target quantity. Leave empty for bulk.",
+  "topic": "I would like",
+  "topics": {
+   "quote": "A wholesale quotation",
+   "info": "Product information",
+   "sample": "A sample",
+   "private": "To discuss private label"
+  },
+  "wa": "Open in WhatsApp",
+  "mail": "Open in my e-mail program",
+  "waNote": "Opens WhatsApp with your message to +212 726-864-565.",
+  "mailNote": "Opens your e-mail program with a message to our address.",
+  "opened": "We tried to open the application you chose. Your message is only sent once you press send there. If nothing opened, copy the text below.",
+  "copy": "Copy the message",
+  "copied": "Copied",
+  "preview": "Your message",
+  "errReq": "Please fill in this field.",
+  "errMail": "Please enter a valid e-mail address.",
+  "errTop": "Some fields need your attention.",
+  "optional": "optional",
+  "subject": "Wholesale enquiry",
+  "greeting": "Hello, I would like",
+  "direct": "Direct contact",
+  "whatsapp": "WhatsApp",
+  "phone": "Phone",
+  "emailL": "E-mail",
+  "address": "Address",
+  "hours": "Opening hours",
+  "hoursV": "Monday to Saturday, 9:00 to 18:00 (GMT)",
+  "plant": "Production site",
+  "plantV": "Agadir, as stated by the group",
+  "social": "Social media",
+  "visitTitle": "Visits and distribution",
+  "visitText": "You can visit us by appointment. If you would like to distribute our products, tell us about your market and the volume you expect.",
+  "send": "Send enquiry",
+  "sending": "Sending...",
+  "sendNote": "Sends your enquiry directly to our Marrakech wholesale team.",
+  "sent": "Thank you. Your enquiry has been sent — our team will reply shortly.",
+  "sendErr": "Could not send right now. Please try again or send via WhatsApp."
+ },
+ "footer": {
+  "about": "Moroccan cosmetic ingredients and finished products for professional buyers. A company of the Organica group.",
+  "products": "Products",
+  "learn": "Learn",
+  "company": "Company",
+  "help": "Ordering and legal",
+  "rights": "All rights reserved."
+ },
+ "notFound": {
+  "t": "Page not found",
+  "h": "This page does not exist",
+  "p": "It may have been part of our former online shop. The catalogue and the contact page are good places to continue."
+ },
+ "finished": [
+  [
+   "fc-argan-dropper",
+   "Argan oil in a dropper bottle"
+  ],
+  [
+   "argan-oil-pump",
+   "Argan oil for hair, pump bottle"
+  ],
+  [
+   "fc-hair-serum",
+   "Hair serum with castor oil"
+  ],
+  [
+   "fc-shampoo",
+   "Rosemary shampoo"
+  ],
+  [
+   "fc-conditioner",
+   "Conditioner with orange blossom"
+  ],
+  [
+   "fc-hair-mask",
+   "Hair mask with shea butter and honey"
+  ],
+  [
+   "fc-red-clay",
+   "Red clay hair mask"
+  ],
+  [
+   "fc-ghassoul-paste",
+   "Ghassoul paste with rose"
+  ],
+  [
+   "fc-clay-rose",
+   "Ghassoul and rose water mask set"
+  ],
+  [
+   "fc-body-scrub",
+   "Coffee body scrub"
+  ],
+  [
+   "fc-prickly-scrub",
+   "Prickly pear body scrub"
+  ],
+  [
+   "fc-prickly-cream",
+   "Prickly pear cream"
+  ],
+  [
+   "fc-night-cream",
+   "Night cream with verbena"
+  ],
+  [
+   "fc-jojoba",
+   "Jojoba oil, pump bottle"
+  ],
+  [
+   "fc-kohl",
+   "Kohl powder with wooden applicator"
+  ],
+  [
+   "black-soap-argan",
+   "Black soap with argan oil, jar"
+  ]
+ ],
+ "alt": {
+  "argan-nuts": "Argan nuts",
+  "argan-kernels": "Hands holding argan kernels",
+  "argan-fruit": "Green argan fruit on the branch",
+  "argan-tree": "Goats in an argan tree",
+  "argan-tree-field": "Argan tree in a dry field",
+  "argan-oil-tagine": "Argan nuts, kernels and a small bottle of oil",
+  "argan-oil-bulk": "Rows of argan oil cans in the workshop",
+  "argan-oil-bottle": "Argan oil in a decorated glass bottle",
+  "argan-oil-pump": "Argan oil pump bottle with argan nuts",
+  "argan-cooperative": "Women sorting argan nuts in a cooperative",
+  "hair": "Hands parting dark, shiny hair",
+  "prickly-pear-fruit": "Ripe prickly pears on the cactus",
+  "prickly-pear-cut": "Whole and cut prickly pears",
+  "prickly-pear-oil": "One-litre bottle of prickly pear seed oil",
+  "prickly-pear-oil-light": "Bottle of prickly pear seed oil held to the light",
+  "ghassoul-powder": "Ghassoul powder beside its jar",
+  "black-soap": "Moroccan black soap in a brass bowl",
+  "black-soap-bowl": "Beldi soap paste with a wooden spatula",
+  "black-soap-argan": "Jar of black soap with argan oil",
+  "black-soap-argan-pail": "25 kg pail of black soap with argan oil",
+  "black-soap-eucalyptus-pail": "25 kg pail of soap with eucalyptus",
+  "black-soap-aker-pail": "25 kg pail of soap with aker fassi",
+  "roses": "Pink damask roses",
+  "rose-water": "Bottle of rose water with dried rosebuds",
+  "aker-fassi": "Red aker fassi powder",
+  "aker-fassi-jar": "Jar and dish of aker fassi",
+  "aker-lip-pot": "Clay pots glazed with aker fassi",
+  "aker-pots": "Small terracotta pots",
+  "nila-powder": "Blue nila powder being scooped",
+  "nila-scoop": "Blue nila powder with a scoop",
+  "nila-dish": "Dish of blue nila powder",
+  "nila-jar": "Blue nila powder beside its jar",
+  "nila-parcel": "Sealed parcel of nila powder on a scale",
+  "nila-mask-pail": "10 kg pail of blue nila mask",
+  "sidr-powder": "Sidr powder with dried leaves",
+  "tabrima-powder": "Brown tabrima powder in a dish",
+  "nigella-can": "5 L can of nigella oil",
+  "jojoba-can": "5 L can of jojoba oil",
+  "kessa": "Kessa gloves in several colours",
+  "kessa-soap": "Kessa gloves with a jar of black soap",
+  "pumice": "Engraved terracotta stones",
+  "pumice-knit": "Pumice stones in knitted wool",
+  "workshop-bottles": "Bottles and jars ready for labelling",
+  "workshop-droppers": "Rows of filled dropper bottles",
+  "workshop-filled": "Labelled bottles of oil on a steel table",
+  "workshop-serum": "Private label oil bottles in the workshop",
+  "workshop-pails": "Pails, a can and bottles ready for shipping",
+  "private-label-jars": "Private label jars and bottles stacked",
+  "private-label-set": "Jars of beldi soap, ghassoul, tabrima and nila masks",
+  "private-label-range": "Private label range with gold caps",
+  "label-mockup": "Jar and bottle with a space for your label",
+  "colour-samples": "Six open jars with samples of different colours",
+  "packed-jars": "Cartons packed with jars",
+  "packed-cartons": "Open cartons of jars seen from above",
+  "pallet": "Wrapped pallet ready for dispatch",
+  "range-terrace": "Cream, rose water and oil on a terrace",
+  "essential-oils": "Essential oil bottles with chamomile flowers",
+  "hero-nila": "Blue nila powder in a clay bowl",
+  "hero-aker": "Red aker fassi powder, close up",
+  "hero-sidr": "Green sidr powder with dried leaves"
+ }
+}

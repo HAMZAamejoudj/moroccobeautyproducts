@@ -1,0 +1,502 @@
+{
+ "dir": "ltr",
+ "langName": "Français",
+ "skip": "Aller au contenu",
+ "menu": "Menu",
+ "close": "Fermer",
+ "homeLabel": "Accueil",
+ "language": "Langue",
+ "nav": {
+  "products": "Produits",
+  "benefits": "Bienfaits",
+  "privateLabel": "Marque privée",
+  "about": "À propos",
+  "blog": "Blog",
+  "contact": "Contact",
+  "quote": "Demander un devis",
+  "allProducts": "Voir tout le catalogue",
+  "megaNote": "Matières premières, produits de hammam et cosmétiques finis, chiffrés selon la quantité et la destination."
+ },
+ "cats": {
+  "oils": [
+   "Huiles naturelles",
+   "Huiles pressées de graines, d’amandons et de fruits, pour peau et cheveux."
+  ],
+  "essential": [
+   "Huiles essentielles",
+   "Huiles aromatiques pour parfumerie, savon et massage."
+  ],
+  "powders": [
+   "Poudres de beauté",
+   "Argile, feuilles et couleurs pour masques et cheveux."
+  ],
+  "hammam": [
+   "Produits de hammam",
+   "Savons beldi, gants et pierres en terre cuite."
+  ],
+  "hydrosols": [
+   "Hydrolats",
+   "Eau florale pour lotions et masques."
+  ],
+  "finished": [
+   "Cosmétiques finis",
+   "Prêts à remplir ou à étiqueter."
+  ],
+  "culinary": [
+   "Huiles culinaires",
+   "Huile d’argan torréfiée pour l’alimentation."
+  ]
+ },
+ "blogCats": {
+  "argan": [
+   "Huile d’argan",
+   "Articles sur l’huile d’argan : l’arbre, l’huile, sa composition et son usage sur les cheveux et la peau."
+  ],
+  "powders": [
+   "Poudres et argile",
+   "Articles sur la nila, l’aker fassi, le sidr, la tbrima et le ghassoul : composition, recettes et précautions."
+  ],
+  "hammam": [
+   "Rituel du hammam",
+   "Articles sur le savon noir, le gant kessa et les pierres en terre cuite, à la maison et au spa."
+  ],
+  "oils": [
+   "Figue de Barbarie",
+   "Articles sur l’huile de pépins de figue de Barbarie, du pressage à la routine quotidienne."
+  ],
+  "business": [
+   "Achat et marque privée",
+   "Articles pour acheteurs : choix du fournisseur, marque privée, commandes de gros et questions sur l’entreprise."
+  ]
+ },
+ "cta": {
+  "quote": "Demander un devis de gros",
+  "info": "Demander des informations",
+  "sample": "Demander un échantillon",
+  "private": "Parler de marque privée",
+  "sales": "Contacter le service commercial",
+  "view": "Voir le produit",
+  "read": "Lire",
+  "readGuide": "Lire le guide",
+  "all": "Tout"
+ },
+ "product": {
+  "facts": "En bref",
+  "botanical": "Nom botanique",
+  "inci": "Nom INCI",
+  "origin": "Origine",
+  "method": "Méthode",
+  "form": "Forme",
+  "category": "Catégorie",
+  "packs": "Formats répertoriés",
+  "buying": "Acheter ce produit",
+  "buyingText": "Les prix dépendent de la quantité, de la qualité et de la destination : chaque demande reçoit son devis. Indiquez la quantité, le pays de livraison et les documents attendus par votre équipe.",
+  "packsText": "Formats issus de nos fiches. D’autres peuvent être étudiés.",
+  "sampleTitle": "Échantillons",
+  "sampleText": "Les quantités d’essai sont gratuites pour les professionnels. Les nouveaux clients paient le transport, déduit de la première commande.",
+  "plTitle": "Marque privée",
+  "plText": "Ce produit peut faire l’objet d’un projet de marque privée, avec votre contenant et votre étiquette.",
+  "docTitle": "Documents",
+  "docText": "Demandez le certificat d’analyse, la fiche de sécurité et la déclaration INCI du lot en cours. Les certificats se confirment produit par produit.",
+  "storeTitle": "Stockage",
+  "related": "Va bien avec",
+  "learn": "En savoir plus",
+  "inciNote": "Nom de référence. À confirmer sur la fiche technique de votre lot.",
+  "noPhoto": "Photo à venir",
+  "contents": "Sur cette page",
+  "onRequest": "Confirmé dans votre devis",
+  "faq": "Questions fréquentes"
+ },
+ "values": {
+  "cold": "Pression à froid",
+  "roastCold": "Pression d’amandons torréfiés",
+  "steam": "Distillation à la vapeur",
+  "expressed": "Expression à froid du zeste",
+  "milled": "Séchage, broyage et tamisage",
+  "saponified": "Saponification traditionnelle d’huile d’olive et d’olives",
+  "distWater": "Distillation de pétales de rose (à confirmer par lot)",
+  "ready": "Cosmétique prêt à l’emploi",
+  "macerate": "Macération dans une huile de support (à confirmer)",
+  "handmade": "Cousu ou façonné à la main",
+  "washed": "Lavage, séchage au soleil, broyage",
+  "morocco": "Maroc",
+  "moroccoSW": "Sud-ouest du Maroc",
+  "moulouya": "Vallée de la Moulouya, Maroc",
+  "ask": "Demandez l’origine du lot en cours",
+  "moroccoMade": "Fabriqué au Maroc",
+  "italy": "Italie (selon le nom ; demandez la preuve)",
+  "liquid": "Huile liquide",
+  "powder": "Poudre fine",
+  "powderStone": "Poudre ou pierre",
+  "paste": "Pâte molle",
+  "water": "Liquide",
+  "object": "Accessoires",
+  "various": "Diverses",
+  "bulkAsk": "Vrac sur demande",
+  "kg5": "À partir de 5 kg",
+  "litre1": "À partir de 1 L"
+ },
+ "storage": {
+  "oil": "Fermé, au frais et dans le noir, loin de la chaleur. Utilisez d’abord les contenants ouverts.",
+  "powder": "Au sec, fermé et à l’abri de la lumière. Toujours une cuillère sèche.",
+  "soap": "Contenant fermé, à température ambiante. Évitez l’eau.",
+  "water": "Au frais et dans le noir. À utiliser vite après ouverture.",
+  "eo": "Au frais, dans le noir, plein et bien fermé, loin des flammes.",
+  "object": "Au sec et aéré."
+ },
+ "catalog": {
+  "t": "Cosmétiques marocains en gros | Catalogue huiles, savons, argile, poudres",
+  "h": "Catalogue de cosmétiques marocains en gros",
+  "d": "Le catalogue complet : huiles, huiles essentielles, poudres, savons noirs, eau de rose et cosmétiques finis du Maroc, en vrac ou marque privée.",
+  "intro": "Tout ce que nous fournissons, d’une bouteille d’un litre d’huile de figue de Barbarie à une palette de savon noir. Filtrez par famille, ouvrez une page, puis demandez un devis.",
+  "filter": "Filtrer par famille",
+  "search": "Chercher un produit",
+  "none": "Aucun produit ne correspond. Essayez un autre mot ou écrivez-nous.",
+  "count": "produits"
+ },
+ "blog": {
+  "t": "Blog beauté marocaine : guides et conseils",
+  "h": "Le journal de la beauté marocaine",
+  "d": "Guides des ingrédients de beauté marocains, rituels du hammam, marque privée et achat en gros, relus avec soin au regard des preuves.",
+  "featured": "À la une",
+  "allArticles": "Tous les articles",
+  "search": "Chercher un article",
+  "none": "Aucun article ne correspond à cette recherche.",
+  "page": "Page",
+  "prev": "Précédent",
+  "next": "Suivant",
+  "related": "Articles liés",
+  "contents": "Dans cet article",
+  "productsTitle": "Produits cités",
+  "category": "Thèmes",
+  "of": "sur",
+  "results": "résultats"
+ },
+ "benefitsHub": {
+  "intro": "Que fait vraiment chaque ingrédient marocain ? Ces guides expliquent l’usage, les limites et le vocabulaire. Ils s’adressent à ceux qui utilisent les produits et aux marques qui doivent les décrire avec exactitude.",
+  "note": "Un ingrédient cosmétique nettoie, adoucit, parfume ou colore. Il ne soigne pas de maladie. Là où nos anciennes pages en disaient plus, nous les avons corrigées.",
+  "productLink": "Voir le produit"
+ },
+ "guides": {
+  "note": "Ce guide fait aussi partie de notre journal."
+ },
+ "home": {
+  "t": "Produits de beauté bio du Maroc en gros | Argan et ghassoul",
+  "d": "Produits de beauté marocains en gros : huile d’argan, figue de Barbarie, savon noir, ghassoul, eau de rose et marque privée, livrés partout.",
+  "h": "Fournisseur de produits de beauté marocains en gros",
+  "lead": "Huiles, savon noir, argile et poudres de couleur du Maroc, en vrac ou à votre marque.",
+  "cta2": "Parcourir le catalogue",
+  "strip": [
+   "Nila",
+   "Aker fassi",
+   "Sidr",
+   "Argan",
+   "Rose",
+   "Savon noir"
+  ],
+  "catTitle": "Sept familles, un fournisseur",
+  "catLead": "Commandez un seul fût, ou réunissez savon, argile et huile dans le même envoi.",
+  "catBody": "Chaque matière première est sourcée directement auprès des coopératives de Marrakech et du Souss-Massa, conditionnée à la demande pour les spas, formulateurs et marques blanches, puis expédiée dans le monde entier.",
+  "catSpecs": [
+   [
+    "Consolidation",
+    "Mélangez huiles, poudres, hydrolats et savon noir sur une seule palette"
+   ],
+   [
+    "Conditionnement",
+    "De 250 ml à 200 L pour les liquides ; seaux et sacs de 5 kg à 25 kg"
+   ],
+   [
+    "Documents",
+    "COA, FDS et certificats d'origine préparés pour chaque lot"
+   ]
+  ],
+  "featTitle": "Ce que les acheteurs demandent d’abord",
+  "originTitle": "Cultivé, extrait et pressé au Maroc",
+  "originText": [
+   "L’arganier pousse dans le sud-ouest. Le ghassoul est extrait dans la vallée de la Moulouya. La rose de Damas fleurit au sud du Haut Atlas. Le savon beldi a besoin d’olives, et l’olivier pousse presque partout.",
+   "Nous travaillons avec des producteurs et des coopératives, puis préparons la marchandise au Maroc pour l’export. Tout le catalogue n’est pas marocain : le jojoba et certaines huiles essentielles viennent d’ailleurs, et leurs pages le disent."
+  ],
+  "originLink": "À propos de l’entreprise",
+  "originCap": "Tri des noix d’argan dans une coopérative",
+  "wsTitle": "Le déroulé d’une commande de gros",
+  "ws": [
+   [
+    "Dites-nous votre besoin",
+    "Produit, quantité, pays et documents. Le formulaire prépare le message."
+   ],
+   [
+    "Testez un échantillon",
+    "Le produit est gratuit. Les nouveaux clients paient le transport, déduit de la première commande."
+   ],
+   [
+    "Vérifiez les documents",
+    "Analyse, fiche de sécurité et INCI du lot, selon disponibilité."
+   ],
+   [
+    "Validez le devis",
+    "Prix, Incoterm, quantité minimale et délai de préparation, par écrit."
+   ]
+  ],
+  "plTitle": "Votre étiquette sur des produits marocains",
+  "plText": "Choisissez un produit, un contenant et une étiquette. Nous remplissons, contrôlons et expédions. Jeunes marques, spas et marques établies suivent les mêmes cinq étapes.",
+  "plSteps": [
+   "Choix des produits",
+   "Personnalisation",
+   "Marquage et production",
+   "Contrôle qualité",
+   "Expédition internationale"
+  ],
+  "plLink": "Le fonctionnement de la marque privée",
+  "qTitle": "Des documents avant les adjectifs",
+  "qText": "Nous n’affichons aucun logo de certification sur ce site. Un certificat couvre un produit, un site et une période : nous en parlons avec vous pour l’article précis que vous achetez.",
+  "qLink": "Notre contrôle qualité",
+  "indTitle": "Qui achète chez nous",
+  "ind": [
+   [
+    "Marques cosmétiques",
+    "Une gamme finie ou un ingrédient phare."
+   ],
+   [
+    "Importateurs et distributeurs",
+    "Palettes mixtes avec documents d’export."
+   ],
+   [
+    "Spas et hammams",
+    "Seaux pour les cabines, pots pour l’accueil."
+   ],
+   [
+    "Détaillants",
+    "Produits prêts à vendre à votre étiquette."
+   ],
+   [
+    "Formulateurs",
+    "Matières premières avec données techniques."
+   ]
+  ],
+  "eduTitle": "Comprendre avant d’acheter",
+  "eduLead": "Des guides clairs sur ce que fait chaque ingrédient, et ce qu’il ne fait pas.",
+  "eduBlog": "Tous les articles",
+  "eduBenefits": "Tous les guides",
+  "expTitle": "Quitter le Maroc en express, par avion ou par mer",
+  "expText": "Les échantillons partent en express. Les plus grandes commandes quittent Casablanca, Tanger Med ou Agadir. Vous recevez, sur demande, des photos de la marchandise emballée, avec les documents d’export.",
+  "expLink": "Informations de livraison",
+  "cTitle": "Dites-nous ce que vous voulez créer",
+  "cText": "Envoyez le produit, la quantité et le pays. Une personne vous répondra depuis Marrakech.",
+  "facts": [
+   [
+    "Dès 5 L",
+    "d’huile d’argan"
+   ],
+   [
+    "Échantillons offerts",
+    "port payé par les nouveaux clients"
+   ],
+   [
+    "3 ports",
+    "Casablanca, Tanger Med, Agadir"
+   ]
+  ]
+ },
+ "contact": {
+  "t": "Contact | Produits de beauté marocains en gros",
+  "h": "Contacter notre équipe gros et marque privée",
+  "d": "Contactez Morocco Beauty Products à Marrakech pour un devis, des échantillons ou une marque privée. WhatsApp, téléphone, e-mail et formulaire.",
+  "intro": "Remplissez le formulaire et choisissez comment l’envoyer. Vous pouvez aussi écrire ou appeler directement.",
+  "formTitle": "Préparez votre demande",
+  "how": "Envoyez votre demande directement à notre équipe export, ou ouvrez-la dans WhatsApp.",
+  "name": "Nom",
+  "company": "Entreprise",
+  "country": "Pays",
+  "email": "E-mail",
+  "product": "Produit",
+  "choose": "Choisir un produit",
+  "several": "Plusieurs produits",
+  "other": "Autre",
+  "qty": "Quantité",
+  "qtyHint": "Par exemple 25 L, 50 kg ou 300 pots",
+  "needs": "Besoins d’approvisionnement",
+  "needsHint": "Qualité, documents, date, conditions de livraison",
+  "pl": "Besoins en marque privée",
+  "plHint": "Contenant, étiquette, quantité visée. Laissez vide pour du vrac.",
+  "topic": "Je souhaite",
+  "topics": {
+   "quote": "Un devis de gros",
+   "info": "Des informations sur un produit",
+   "sample": "Un échantillon",
+   "private": "Parler de marque privée"
+  },
+  "wa": "Ouvrir dans WhatsApp",
+  "mail": "Ouvrir dans ma messagerie",
+  "waNote": "Ouvre WhatsApp avec votre message pour le +212 726-864-565.",
+  "mailNote": "Ouvre votre logiciel de messagerie avec un message à notre adresse.",
+  "opened": "Nous avons tenté d’ouvrir l’application choisie. Votre message n’est envoyé que lorsque vous appuyez sur envoyer. Si rien ne s’est ouvert, copiez le texte ci-dessous.",
+  "copy": "Copier le message",
+  "copied": "Copié",
+  "preview": "Votre message",
+  "errReq": "Veuillez remplir ce champ.",
+  "errMail": "Veuillez saisir une adresse e-mail valide.",
+  "errTop": "Certains champs sont à compléter.",
+  "optional": "facultatif",
+  "subject": "Demande de gros",
+  "greeting": "Bonjour, je souhaite",
+  "direct": "Contact direct",
+  "whatsapp": "WhatsApp",
+  "phone": "Téléphone",
+  "emailL": "E-mail",
+  "address": "Adresse",
+  "hours": "Horaires",
+  "hoursV": "Du lundi au samedi, de 9 h à 18 h (GMT)",
+  "plant": "Site de production",
+  "plantV": "Agadir, selon le groupe",
+  "social": "Réseaux sociaux",
+  "visitTitle": "Visites et distribution",
+  "visitText": "Vous pouvez nous rendre visite sur rendez-vous. Pour distribuer nos produits, parlez-nous de votre marché et du volume envisagé.",
+  "send": "Envoyer la demande",
+  "sending": "Envoi en cours...",
+  "sendNote": "Envoie votre demande directement à notre équipe à Marrakech.",
+  "sent": "Merci. Votre demande a bien été envoyée — notre équipe vous répondra rapidement.",
+  "sendErr": "Envoi impossible pour le moment. Réessayez ou envoyez par WhatsApp."
+ },
+ "footer": {
+  "about": "Ingrédients cosmétiques et produits finis du Maroc pour acheteurs professionnels. Une entreprise du groupe Organica.",
+  "products": "Produits",
+  "learn": "Comprendre",
+  "company": "Entreprise",
+  "help": "Commande et mentions",
+  "rights": "Tous droits réservés."
+ },
+ "notFound": {
+  "t": "Page introuvable",
+  "h": "Cette page n’existe pas",
+  "p": "Elle faisait peut-être partie de notre ancienne boutique en ligne. Le catalogue et la page contact sont de bons points de départ."
+ },
+ "finished": [
+  [
+   "fc-argan-dropper",
+   "Huile d’argan en flacon pipette"
+  ],
+  [
+   "argan-oil-pump",
+   "Huile d’argan pour cheveux, flacon-pompe"
+  ],
+  [
+   "fc-hair-serum",
+   "Sérum capillaire à l’huile de ricin"
+  ],
+  [
+   "fc-shampoo",
+   "Shampooing au romarin"
+  ],
+  [
+   "fc-conditioner",
+   "Après-shampooing à la fleur d’oranger"
+  ],
+  [
+   "fc-hair-mask",
+   "Masque capillaire au karité et au miel"
+  ],
+  [
+   "fc-red-clay",
+   "Masque capillaire à l’argile rouge"
+  ],
+  [
+   "fc-ghassoul-paste",
+   "Pâte de ghassoul à la rose"
+  ],
+  [
+   "fc-clay-rose",
+   "Coffret masque ghassoul et eau de rose"
+  ],
+  [
+   "fc-body-scrub",
+   "Gommage corps au café"
+  ],
+  [
+   "fc-prickly-scrub",
+   "Gommage corps à la figue de Barbarie"
+  ],
+  [
+   "fc-prickly-cream",
+   "Crème à la figue de Barbarie"
+  ],
+  [
+   "fc-night-cream",
+   "Crème de nuit à la verveine"
+  ],
+  [
+   "fc-jojoba",
+   "Huile de jojoba, flacon-pompe"
+  ],
+  [
+   "fc-kohl",
+   "Khôl en poudre avec applicateur en bois"
+  ],
+  [
+   "black-soap-argan",
+   "Savon noir à l’huile d’argan, pot"
+  ]
+ ],
+ "alt": {
+  "argan-nuts": "Noix d’argan",
+  "argan-kernels": "Mains tenant des amandons d’argan",
+  "argan-fruit": "Fruits d’arganier verts sur la branche",
+  "argan-tree": "Chèvres dans un arganier",
+  "argan-tree-field": "Arganier dans un champ sec",
+  "argan-oil-tagine": "Noix, amandons et petite bouteille d’huile d’argan",
+  "argan-oil-bulk": "Rangées de bidons d’huile d’argan dans l’atelier",
+  "argan-oil-bottle": "Huile d’argan dans un flacon décoré",
+  "argan-oil-pump": "Flacon-pompe d’huile d’argan et noix",
+  "argan-cooperative": "Femmes triant des noix d’argan dans une coopérative",
+  "hair": "Mains écartant des cheveux foncés et brillants",
+  "prickly-pear-fruit": "Figues de Barbarie mûres sur le cactus",
+  "prickly-pear-cut": "Figues de Barbarie entières et coupées",
+  "prickly-pear-oil": "Bouteille d’un litre d’huile de pépins de figue de Barbarie",
+  "prickly-pear-oil-light": "Bouteille d’huile de figue de Barbarie tenue à la lumière",
+  "ghassoul-powder": "Poudre de ghassoul à côté de son pot",
+  "black-soap": "Savon noir marocain dans un bol en laiton",
+  "black-soap-bowl": "Pâte de savon beldi avec une spatule en bois",
+  "black-soap-argan": "Pot de savon noir à l’huile d’argan",
+  "black-soap-argan-pail": "Seau de 25 kg de savon noir à l’huile d’argan",
+  "black-soap-eucalyptus-pail": "Seau de 25 kg de savon à l’eucalyptus",
+  "black-soap-aker-pail": "Seau de 25 kg de savon à l’aker fassi",
+  "roses": "Roses de Damas roses",
+  "rose-water": "Flacon d’eau de rose et boutons de rose séchés",
+  "aker-fassi": "Poudre rouge d’aker fassi",
+  "aker-fassi-jar": "Pot et coupelle d’aker fassi",
+  "aker-lip-pot": "Pots de terre cuite enduits d’aker fassi",
+  "aker-pots": "Petits pots en terre cuite",
+  "nila-powder": "Poudre de nila bleue prélevée à la pelle",
+  "nila-scoop": "Poudre de nila bleue avec une pelle",
+  "nila-dish": "Coupelle de poudre de nila bleue",
+  "nila-jar": "Poudre de nila bleue à côté de son pot",
+  "nila-parcel": "Colis scellé de poudre de nila sur une balance",
+  "nila-mask-pail": "Seau de 10 kg de masque à la nila bleue",
+  "sidr-powder": "Poudre de sidr et feuilles séchées",
+  "tabrima-powder": "Poudre de tabrima brune dans une coupelle",
+  "nigella-can": "Bidon de 5 L d’huile de nigelle",
+  "jojoba-can": "Bidon de 5 L d’huile de jojoba",
+  "kessa": "Gants kessa de plusieurs couleurs",
+  "kessa-soap": "Gants kessa et pot de savon noir",
+  "pumice": "Pierres en terre cuite gravées",
+  "pumice-knit": "Pierres habillées de laine tricotée",
+  "workshop-bottles": "Flacons et pots prêts à étiqueter",
+  "workshop-droppers": "Rangées de flacons pipettes remplis",
+  "workshop-filled": "Flacons d’huile étiquetés sur une table en acier",
+  "workshop-serum": "Flacons d’huile en marque privée dans l’atelier",
+  "workshop-pails": "Seaux, bidon et flacons prêts à expédier",
+  "private-label-jars": "Pots et flacons en marque privée empilés",
+  "private-label-set": "Pots de savon beldi, ghassoul, tabrima et nila",
+  "private-label-range": "Gamme en marque privée à capuchons dorés",
+  "label-mockup": "Pot et flacon avec un espace pour votre étiquette",
+  "colour-samples": "Six pots ouverts aux échantillons de couleurs différentes",
+  "packed-jars": "Cartons remplis de pots",
+  "packed-cartons": "Cartons de pots ouverts vus d’en haut",
+  "pallet": "Palette filmée prête au départ",
+  "range-terrace": "Crème, eau de rose et huile sur une terrasse",
+  "essential-oils": "Flacons d’huiles essentielles et fleurs de camomille",
+  "hero-nila": "Poudre de nila bleue dans un bol en terre",
+  "hero-aker": "Poudre d’aker fassi rouge, vue de près",
+  "hero-sidr": "Poudre de sidr verte et feuilles séchées"
+ }
+}

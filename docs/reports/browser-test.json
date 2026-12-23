@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-22",
+ "passed": 58,
+ "failed": 0,
+ "results": [
+  {
+   "name": "303 pages at 360px: no errors, missing files or sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "303 pages at 1440px: no errors, missing files or sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "97 pages at 768px: no errors, missing files or sideways scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en product menu opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en product menu lists products",
+   "ok": true,
+   "detail": "27"
+  },
+  {
+   "name": "/en Escape closes the menu",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en language switch stays on the same page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en catalogue family filter",
+   "ok": true,
+   "detail": "37 → 4"
+  },
+  {
+   "name": "/en catalogue search without a match says so",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en blog search",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/en form is prefilled from the product page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en empty form shows errors and opens nothing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en focus moves to the first error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en wrong e-mail is refused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en WhatsApp opens with the right number and text",
+   "ok": true,
+   "detail": "/212641517831"
+  },
+  {
+   "name": "/en e-mail link is complete",
+   "ok": true,
+   "detail": "mailto:order@moroccobeautyproducts.com?subject=Wholesale%20enquiry%3A%"
+  },
+  {
+   "name": "/en form does not claim that the message was sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/en phone menu opens with products",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr product menu opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr product menu lists products",
+   "ok": true,
+   "detail": "27"
+  },
+  {
+   "name": "/fr Escape closes the menu",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr language switch stays on the same page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr catalogue family filter",
+   "ok": true,
+   "detail": "37 → 4"
+  },
+  {
+   "name": "/fr catalogue search without a match says so",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr blog search",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/fr form is prefilled from the product page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr empty form shows errors and opens nothing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr focus moves to the first error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr wrong e-mail is refused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr WhatsApp opens with the right number and text",
+   "ok": true,
+   "detail": "/212641517831"
+  },
+  {
+   "name": "/fr e-mail link is complete",
+   "ok": true,
+   "detail": "mailto:order@moroccobeautyproducts.com?subject=Demande%20de%20gros%3A%"
+  },
+  {
+   "name": "/fr form does not claim that the message was sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/fr phone menu opens with products",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar product menu opens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar product menu lists products",
+   "ok": true,
+   "detail": "27"
+  },
+  {
+   "name": "/ar Escape closes the menu",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar language switch stays on the same page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar catalogue family filter",
+   "ok": true,
+   "detail": "37 → 4"
+  },
+  {
+   "name": "/ar catalogue search without a match says so",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar blog search",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "/ar form is prefilled from the product page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar empty form shows errors and opens nothing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar focus moves to the first error",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar wrong e-mail is refused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar WhatsApp opens with the right number and text",
+   "ok": true,
+   "detail": "/212641517831"
+  },
+  {
+   "name": "/ar e-mail link is complete",
+   "ok": true,
+   "detail": "mailto:order@moroccobeautyproducts.com?subject=%D8%A7%D8%B3%D8%AA%D9%8"
+  },
+  {
+   "name": "/ar form does not claim that the message was sent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/ar phone menu opens with products",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "article readable without JavaScript",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "catalogue readable without JavaScript",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "/product_details?id=42 answers 301",
+   "ok": true,
+   "detail": "/sweet-almond-oil"
+  },
+  {
+   "name": "/ar/product_details.php?id=23 answers 301",
+   "ok": true,
+   "detail": "/ar/moroccan-wholesale-suppliers-of-argan-oil"
+  },
+  {
+   "name": "/shop answers 301",
+   "ok": true,
+   "detail": "/wholesale-of-moroccan-skincare"
+  },
+  {
+   "name": "/index.php answers 301",
+   "ok": true,
+   "detail": "/"
+  },
+  {
+   "name": "/blog?page=2 answers 301",
+   "ok": true,
+   "detail": "/blog/page/2"
+  },
+  {
+   "name": "/cart answers 404",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "name": "/checkout answers 404",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "name": "/nothing-here answers 404",
+   "ok": true,
+   "detail": "404"
+  }
+ ]
+}

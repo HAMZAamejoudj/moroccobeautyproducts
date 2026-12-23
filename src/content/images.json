@@ -1,0 +1,632 @@
+{
+ "argan-nuts": {
+  "w": 1920,
+  "h": 1239,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "argan-kernels": {
+  "w": 1280,
+  "h": 1280,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "argan-fruit": {
+  "w": 720,
+  "h": 880,
+  "sizes": []
+ },
+ "argan-tree": {
+  "w": 1600,
+  "h": 1067,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "argan-tree-field": {
+  "w": 1364,
+  "h": 770,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "argan-oil-tagine": {
+  "w": 1919,
+  "h": 971,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "argan-oil-bulk": {
+  "w": 1280,
+  "h": 720,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "argan-oil-bottle": {
+  "w": 1060,
+  "h": 1060,
+  "sizes": [
+   640
+  ]
+ },
+ "argan-oil-pump": {
+  "w": 648,
+  "h": 962,
+  "sizes": []
+ },
+ "argan-cooperative": {
+  "w": 500,
+  "h": 359,
+  "sizes": []
+ },
+ "hero-nila": {
+  "w": 1600,
+  "h": 864,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "hero-aker": {
+  "w": 1552,
+  "h": 848,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "hero-sidr": {
+  "w": 1600,
+  "h": 800,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "hair": {
+  "w": 1085,
+  "h": 737,
+  "sizes": [
+   640
+  ]
+ },
+ "prickly-pear-fruit": {
+  "w": 1818,
+  "h": 1364,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "prickly-pear-cut": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   640
+  ]
+ },
+ "prickly-pear-oil": {
+  "w": 1600,
+  "h": 1600,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "prickly-pear-oil-light": {
+  "w": 960,
+  "h": 1280,
+  "sizes": [
+   640
+  ]
+ },
+ "ghassoul-powder": {
+  "w": 1280,
+  "h": 1280,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "black-soap": {
+  "w": 1818,
+  "h": 1364,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "black-soap-bowl": {
+  "w": 978,
+  "h": 720,
+  "sizes": [
+   640
+  ]
+ },
+ "black-soap-argan": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "black-soap-argan-pail": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "black-soap-eucalyptus-pail": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "black-soap-aker-pail": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "roses": {
+  "w": 1200,
+  "h": 782,
+  "sizes": [
+   640
+  ]
+ },
+ "rose-water": {
+  "w": 300,
+  "h": 262,
+  "sizes": []
+ },
+ "aker-fassi": {
+  "w": 1080,
+  "h": 1240,
+  "sizes": [
+   640
+  ]
+ },
+ "aker-fassi-jar": {
+  "w": 1080,
+  "h": 609,
+  "sizes": [
+   640
+  ]
+ },
+ "aker-lip-pot": {
+  "w": 1218,
+  "h": 545,
+  "sizes": [
+   640
+  ]
+ },
+ "aker-pots": {
+  "w": 459,
+  "h": 461,
+  "sizes": []
+ },
+ "nila-powder": {
+  "w": 964,
+  "h": 645,
+  "sizes": [
+   640
+  ]
+ },
+ "nila-scoop": {
+  "w": 470,
+  "h": 470,
+  "sizes": []
+ },
+ "nila-dish": {
+  "w": 1034,
+  "h": 510,
+  "sizes": [
+   640
+  ]
+ },
+ "nila-jar": {
+  "w": 1080,
+  "h": 617,
+  "sizes": [
+   640
+  ]
+ },
+ "nila-parcel": {
+  "w": 960,
+  "h": 1280,
+  "sizes": [
+   640
+  ]
+ },
+ "nila-mask-pail": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "sidr-powder": {
+  "w": 794,
+  "h": 596,
+  "sizes": [
+   640
+  ]
+ },
+ "tabrima-powder": {
+  "w": 1000,
+  "h": 1000,
+  "sizes": [
+   640
+  ]
+ },
+ "nigella-can": {
+  "w": 853,
+  "h": 1280,
+  "sizes": [
+   640
+  ]
+ },
+ "jojoba-can": {
+  "w": 853,
+  "h": 1280,
+  "sizes": [
+   640
+  ]
+ },
+ "kessa": {
+  "w": 800,
+  "h": 448,
+  "sizes": [
+   640
+  ]
+ },
+ "kessa-soap": {
+  "w": 960,
+  "h": 960,
+  "sizes": [
+   640
+  ]
+ },
+ "pumice": {
+  "w": 1280,
+  "h": 515,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "pumice-knit": {
+  "w": 1080,
+  "h": 858,
+  "sizes": [
+   640
+  ]
+ },
+ "workshop-bottles": {
+  "w": 1280,
+  "h": 1029,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "workshop-droppers": {
+  "w": 1280,
+  "h": 960,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "workshop-filled": {
+  "w": 1444,
+  "h": 881,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "workshop-serum": {
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "workshop-pails": {
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "private-label-jars": {
+  "w": 1201,
+  "h": 1005,
+  "sizes": [
+   640
+  ]
+ },
+ "private-label-set": {
+  "w": 1280,
+  "h": 1280,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "private-label-range": {
+  "w": 1186,
+  "h": 963,
+  "sizes": [
+   640
+  ]
+ },
+ "label-mockup": {
+  "w": 1280,
+  "h": 852,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "colour-samples": {
+  "w": 1280,
+  "h": 756,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "packed-jars": {
+  "w": 1600,
+  "h": 1572,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "packed-cartons": {
+  "w": 1280,
+  "h": 1153,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "pallet": {
+  "w": 1280,
+  "h": 960,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "range-terrace": {
+  "w": 1080,
+  "h": 773,
+  "sizes": [
+   640
+  ]
+ },
+ "essential-oils": {
+  "w": 1920,
+  "h": 843,
+  "sizes": [
+   640,
+   1080
+  ]
+ },
+ "eo-blue-tansy": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-rosemary": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-anise": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-armoise": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-cajeput": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-cedarwood": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-celery": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-citronella": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-clementine": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-cumin": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-cypress": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-garlic": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-lemon": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "eo-pepper": {
+  "w": 400,
+  "h": 284,
+  "sizes": []
+ },
+ "fc-body-scrub": {
+  "w": 950,
+  "h": 802,
+  "sizes": [
+   640
+  ]
+ },
+ "fc-prickly-scrub": {
+  "w": 864,
+  "h": 747,
+  "sizes": [
+   640
+  ]
+ },
+ "fc-prickly-cream": {
+  "w": 864,
+  "h": 520,
+  "sizes": [
+   640
+  ]
+ },
+ "fc-ghassoul-paste": {
+  "w": 920,
+  "h": 924,
+  "sizes": [
+   640
+  ]
+ },
+ "fc-red-clay": {
+  "w": 1080,
+  "h": 614,
+  "sizes": [
+   640
+  ]
+ },
+ "fc-shampoo": {
+  "w": 777,
+  "h": 665,
+  "sizes": [
+   640
+  ]
+ },
+ "fc-argan-dropper": {
+  "w": 853,
+  "h": 1088,
+  "sizes": [
+   640
+  ]
+ },
+ "fc-hair-serum": {
+  "w": 240,
+  "h": 210,
+  "sizes": []
+ },
+ "fc-conditioner": {
+  "w": 225,
+  "h": 210,
+  "sizes": []
+ },
+ "fc-hair-mask": {
+  "w": 270,
+  "h": 210,
+  "sizes": []
+ },
+ "fc-night-cream": {
+  "w": 300,
+  "h": 204,
+  "sizes": []
+ },
+ "fc-clay-rose": {
+  "w": 300,
+  "h": 190,
+  "sizes": []
+ },
+ "fc-kohl": {
+  "w": 300,
+  "h": 224,
+  "sizes": []
+ },
+ "fc-jojoba": {
+  "w": 270,
+  "h": 224,
+  "sizes": []
+ },
+ "sweet-almond-oil": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "bitter-almond-oil": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "rosehip-oil": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "rosehip-oil-alt": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "avocado-oil": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ },
+ "aloe-vera-oil": {
+  "w": 1024,
+  "h": 1024,
+  "sizes": [
+   640
+  ]
+ }
+}

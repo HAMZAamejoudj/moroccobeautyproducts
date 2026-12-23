@@ -1,0 +1,1232 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/avocado-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/avocado-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/avocado-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "19"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "19"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "19"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "23"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "23"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "23"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "24"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "24"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "24"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "25"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "25"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "25"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "26"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "26"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "26"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "27"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "27"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "27"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-with-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "28"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-black-soap-with-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "28"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-with-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "28"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-suppliers-wholesale-africa-benefits",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "29"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-black-soap-suppliers-wholesale-africa-benefits",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "29"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-suppliers-wholesale-africa-benefits",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "29"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-with-eucalyptus",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-black-soap-with-eucalyptus",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-with-eucalyptus",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-with-aker-fassi",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-black-soap-with-aker-fassi",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-black-soap-with-aker-fassi",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "31"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "32"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "32"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "32"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-blue-nila-face-mask",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "33"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-blue-nila-face-mask",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "33"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-blue-nila-face-mask",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "33"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/nigella-sativa-black-seed-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "34"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/nigella-sativa-black-seed-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "34"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/nigella-sativa-black-seed-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "34"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-blue-tansy-essential-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "35"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-blue-tansy-essential-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "35"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-blue-tansy-essential-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "35"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/jojoba-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "36"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/jojoba-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "36"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/jojoba-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "36"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "41"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/sweet-almond-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/sweet-almond-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/sweet-almond-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/bitter-almond-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/bitter-almond-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/bitter-almond-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/rosehip-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "45"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/rosehip-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "45"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/rosehip-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "45"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/avocado-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "46"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/avocado-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "46"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/avocado-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "46"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/aloe-vera-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "47"
+        }
+      ]
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/aloe-vera-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "47"
+        }
+      ]
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/aloe-vera-oil",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "47"
+        }
+      ]
+    },
+    {
+      "source": "/product_details(\\.php)?",
+      "destination": "/wholesale-of-moroccan-skincare",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/product_details(\\.php)?",
+      "destination": "/ar/wholesale-of-moroccan-skincare",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/product_details(\\.php)?",
+      "destination": "/wholesale-of-moroccan-skincare",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog(\\.php)?",
+      "destination": "/blog",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "source": "/blog(\\.php)?",
+      "destination": "/blog/page/2",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "source": "/blog(\\.php)?",
+      "destination": "/blog/page/3",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "source": "/blog(\\.php)?",
+      "destination": "/blog/page/4",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "page",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "source": "/blog-details(\\.php)?",
+      "destination": "/blog-details/:slug",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "(?<slug>[A-Za-z0-9_-]+)"
+        }
+      ]
+    },
+    {
+      "source": "/getquote(\\.php)?",
+      "destination": "/:p",
+      "statusCode": 301,
+      "has": [
+        {
+          "type": "query",
+          "key": "organica",
+          "value": "(?<p>[A-Za-z0-9_-]+)"
+        }
+      ]
+    },
+    {
+      "source": "/shop(\\.php)?",
+      "destination": "/wholesale-of-moroccan-skincare",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/shop(\\.php)?",
+      "destination": "/ar/wholesale-of-moroccan-skincare",
+      "statusCode": 301
+    },
+    {
+      "source": "/products(\\.php)?",
+      "destination": "/wholesale-of-moroccan-skincare",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/products(\\.php)?",
+      "destination": "/ar/wholesale-of-moroccan-skincare",
+      "statusCode": 301
+    },
+    {
+      "source": "/index(\\.php)?",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en(\\.php)?",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/moroccan-beauty-products-wholesale(\\.php)?",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/moroccan-beauty-products-wholesale(\\.php)?",
+      "destination": "/ar",
+      "statusCode": 301
+    },
+    {
+      "source": "/Authentic-Moroccan-beauty-products(\\.php)?",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/Authentic-Moroccan-beauty-products(\\.php)?",
+      "destination": "/ar/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/argan-oil(\\.php)?",
+      "destination": "/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/argan-oil(\\.php)?",
+      "destination": "/ar/moroccan-wholesale-suppliers-of-argan-oil",
+      "statusCode": 301
+    },
+    {
+      "source": "/argan-in-bulk(\\.php)?",
+      "destination": "/argan-oil-of-morocco",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/argan-in-bulk(\\.php)?",
+      "destination": "/ar/argan-oil-of-morocco",
+      "statusCode": 301
+    },
+    {
+      "source": "/wholesale-certified-partner-for-professional-and-small-business(\\.php)?",
+      "destination": "/argan-oil-of-morocco",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/wholesale-certified-partner-for-professional-and-small-business(\\.php)?",
+      "destination": "/ar/argan-oil-of-morocco",
+      "statusCode": 301
+    },
+    {
+      "source": "/argan-oil-private-label-manufacturer(\\.php)?",
+      "destination": "/private-label",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/argan-oil-private-label-manufacturer(\\.php)?",
+      "destination": "/ar/private-label",
+      "statusCode": 301
+    },
+    {
+      "source": "/privatelabeling(\\.php)?",
+      "destination": "/private-label",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/privatelabeling(\\.php)?",
+      "destination": "/ar/private-label",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-support(\\.php)?",
+      "destination": "/about-organica-group-sarl",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/about-support(\\.php)?",
+      "destination": "/ar/about-organica-group-sarl",
+      "statusCode": 301
+    },
+    {
+      "source": "/arganbenefit(\\.php)?",
+      "destination": "/argan-oil-benefits",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/arganbenefit(\\.php)?",
+      "destination": "/ar/argan-oil-benefits",
+      "statusCode": 301
+    },
+    {
+      "source": "/prickly-pear-oil-morocco(\\.php)?",
+      "destination": "/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/prickly-pear-oil-morocco(\\.php)?",
+      "destination": "/ar/organic-prickly-pear-seed-oil-wholesale",
+      "statusCode": 301
+    },
+    {
+      "source": "/argan-oil-inci-name(\\.php)?",
+      "destination": "/blog-details/argan-oil-ingredient-name",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/argan-oil-inci-name(\\.php)?",
+      "destination": "/ar/blog-details/argan-oil-ingredient-name",
+      "statusCode": 301
+    },
+    {
+      "source": "/argan-oil-for-face(\\.php)?",
+      "destination": "/blog-details/argan-oil-ingredients",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/argan-oil-for-face(\\.php)?",
+      "destination": "/ar/blog-details/argan-oil-ingredients",
+      "statusCode": 301
+    },
+    {
+      "source": "/essential-oil(\\.php)?",
+      "destination": "/essential-oils-wholesale-suppliers",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/essential-oil(\\.php)?",
+      "destination": "/ar/essential-oils-wholesale-suppliers",
+      "statusCode": 301
+    },
+    {
+      "source": "/organica/blog(\\.php)?",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/organica/blog(\\.php)?",
+      "destination": "/ar/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-details/moroccan-blue-nila-powder(\\.php)?",
+      "destination": "/blog-details/moroccan-nila-powder",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/blog-details/moroccan-blue-nila-powder(\\.php)?",
+      "destination": "/ar/blog-details/moroccan-nila-powder",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog-details/the-magic-of-moroccan-beauty-products(\\.php)?",
+      "destination": "/blog-details/moroccan-cosmetics-products",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/blog-details/the-magic-of-moroccan-beauty-products(\\.php)?",
+      "destination": "/ar/blog-details/moroccan-cosmetics-products",
+      "statusCode": 301
+    },
+    {
+      "source": "/shipping(\\.php)?",
+      "destination": "/delivery-Information",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/shipping(\\.php)?",
+      "destination": "/ar/delivery-Information",
+      "statusCode": 301
+    },
+    {
+      "source": "/payment(\\.php)?",
+      "destination": "/how-to-order-pay",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/payment(\\.php)?",
+      "destination": "/ar/how-to-order-pay",
+      "statusCode": 301
+    },
+    {
+      "source": "/leading-of-the-argan-oil-producer-in-morocco(\\.php)?",
+      "destination": "/argan-oil-of-morocco",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/leading-of-the-argan-oil-producer-in-morocco(\\.php)?",
+      "destination": "/ar/argan-oil-of-morocco",
+      "statusCode": 301
+    },
+    {
+      "source": "/benefits(\\.php)?",
+      "destination": "/Benefits-Using-Natural-Beauty-Products",
+      "statusCode": 301
+    },
+    {
+      "source": "/ar/benefits(\\.php)?",
+      "destination": "/ar/Benefits-Using-Natural-Beauty-Products",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/organica/:path((?!blog).*)",
+      "destination": "/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/:page(contact|faq|private-label|blog)\\.php",
+      "destination": "/:page",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
+  ]
+}

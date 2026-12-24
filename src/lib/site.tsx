@@ -73,7 +73,7 @@ export const makePage = (l: Locale) => async function Page({ params }: Params) {
   const path = await pathOf(params);
   return (
     <Shell l={l} path={path}>
-      {path === "" && <><JsonLd data={organization} /><JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: site.name, url: absolute(l, ""), inLanguage: l, publisher: { "@id": organization["@id"] } }} /></>}
+      {path === "" && <><JsonLd data={organization} /><JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: site.name, alternateName: ["moroccobeautyproducts.com"], url: `${site.url}/`, inLanguage: l, publisher: { "@id": organization["@id"] } }} /></>}
       <View l={l} path={path} />
     </Shell>
   );

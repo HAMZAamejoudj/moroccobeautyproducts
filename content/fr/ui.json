@@ -212,10 +212,10 @@
    ]
   ],
   "featTitle": "Ce que les acheteurs demandent d’abord",
-  "originTitle": "Cultivé, extrait et pressé au Maroc",
+  "originTitle": "Formulé et conditionné dans notre atelier de Marrakech",
   "originText": [
-   "L’arganier pousse dans le sud-ouest. Le ghassoul est extrait dans la vallée de la Moulouya. La rose de Damas fleurit au sud du Haut Atlas. Le savon beldi a besoin d’olives, et l’olivier pousse presque partout.",
-   "Nous travaillons avec des producteurs et des coopératives, puis préparons la marchandise au Maroc pour l’export. Tout le catalogue n’est pas marocain : le jojoba et certaines huiles essentielles viennent d’ailleurs, et leurs pages le disent."
+   "Du nila bleu du Sahara à l’argile ghassoul de l’Atlas et aux huiles pressées à froid, chaque lot est préparé, texturé et contrôlé sur place avant l’export.",
+   "Notre masque visage au Nila Bleu est travaillé en lots maîtrisés pour les spas et marques blanches — disponible en seaux de 10 kg ou conditionné dans vos propres pots."
   ],
   "originLink": "À propos de l’entreprise",
   "originCap": "Tri des noix d’argan dans une coopérative",
@@ -436,7 +436,7 @@
   ]
  ],
  "alt": {
-  "argan-nuts": "Noix d’argan",
+  "argan-nuts": "Concassage artisanal des noix d'argan en amandons",
   "argan-kernels": "Mains tenant des amandons d’argan",
   "argan-fruit": "Fruits d’arganier verts sur la branche",
   "argan-tree": "Chèvres dans un arganier",
@@ -451,15 +451,15 @@
   "prickly-pear-cut": "Figues de Barbarie entières et coupées",
   "prickly-pear-oil": "Bouteille d’un litre d’huile de pépins de figue de Barbarie",
   "prickly-pear-oil-light": "Bouteille d’huile de figue de Barbarie tenue à la lumière",
-  "ghassoul-powder": "Poudre de ghassoul à côté de son pot",
-  "black-soap": "Savon noir marocain dans un bol en laiton",
+  "ghassoul-powder": "Argile ghassoul du Maroc en morceaux naturels et en poudre fine",
+  "black-soap": "Pâte de savon noir beldi traditionnel du Maroc",
   "black-soap-bowl": "Pâte de savon beldi avec une spatule en bois",
   "black-soap-argan": "Pot de savon noir à l’huile d’argan",
   "black-soap-argan-pail": "Seau de 25 kg de savon noir à l’huile d’argan",
   "black-soap-eucalyptus-pail": "Seau de 25 kg de savon à l’eucalyptus",
   "black-soap-aker-pail": "Seau de 25 kg de savon à l’aker fassi",
-  "roses": "Roses de Damas roses",
-  "rose-water": "Flacon d’eau de rose et boutons de rose séchés",
+  "roses": "Boutons de rose de Damas séchés du Maroc en vrac",
+  "rose-water": "Flacons spray d'eau de rose biologique du Maroc 100 ml",
   "aker-fassi": "Poudre rouge d’aker fassi",
   "aker-fassi-jar": "Pot et coupelle d’aker fassi",
   "aker-lip-pot": "Pots de terre cuite enduits d’aker fassi",
@@ -493,8 +493,10 @@
   "pallet": "Palette filmée prête au départ",
   "range-terrace": "Crème, eau de rose et huile sur une terrasse",
   "essential-oils": "Flacons d’huiles essentielles et fleurs de camomille",
-  "hero-nila": "Poudre de nila bleue dans un bol en terre",
-  "hero-aker": "Poudre d’aker fassi rouge, vue de près",
-  "hero-sidr": "Poudre de sidr verte et feuilles séchées"
+  "hero-nila": "Poudre de nila bleu du Maroc, texture pure",
+  "hero-aker": "Poudre rouge d'aker fassi du Maroc, gros plan",
+  "hero-sidr": "Poudre fine verte de sidr du Maroc",
+  "argan-oil-bottles": "Flacons d'huile d'argan biologique du Maroc en gros 250 ml",
+  "prickly-pear-bottles": "Huile de pépins de figue de Barbarie du Maroc en gros 1 L et 250 ml"
  }
 }

@@ -118,7 +118,7 @@ export function Home({ l }: { l: Locale }) {
           </dl>
         </div>
         <div className="hero-tiles">
-          {heroTiles.map(([img, slug, n], i) => <a key={img} href={href(l, slug)} className="hero-tile"><Photo l={l} id={img} alt={h.strip[n]} eager sizes={i ? "(min-width: 64rem) 28vw, 60vw" : "(min-width: 64rem) 44vw, 100vw"} /><span>{h.strip[n]}</span></a>)}
+          {heroTiles.map(([img, slug, n], i) => <a key={img} href={href(l, slug)} className="hero-tile"><Photo l={l} id={img} eager sizes={i ? "(min-width: 64rem) 28vw, 60vw" : "(min-width: 64rem) 44vw, 100vw"} /><span>{h.strip[n]}</span></a>)}
         </div>
       </section>
 
@@ -166,9 +166,21 @@ export function Home({ l }: { l: Locale }) {
       </Band>
 
       <Band>
-        <div className="grid items-end gap-10 lg:grid-cols-12">
-          <figure className="lg:col-span-7"><Photo l={l} id="argan-tree-field" className="aspect-[16/10] w-full object-cover" /></figure>
-          <div className="lg:col-span-5">
+        <div className="grid items-center gap-10 lg:grid-cols-12">
+          <div className="flex justify-center lg:col-span-6">
+            <video
+              src="/videos/nila-mask.mp4"
+              poster="/images/nila-mask-pail.webp"
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              aria-label="Moroccan Blue Nila Face Mask preparation"
+              className="aspect-[9/16] max-h-[38rem] w-full max-w-sm bg-stone object-cover"
+            />
+          </div>
+          <div className="lg:col-span-6">
             <h2 className="h-lg">{h.originTitle}</h2>
             {h.originText.map((x) => <p key={x} className="mt-4">{x}</p>)}
             <a href={href(l, "about-organica-group-sarl")} className="link mt-5 inline-block">{h.originLink}</a>

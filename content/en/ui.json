@@ -212,10 +212,10 @@
    ]
   ],
   "featTitle": "What buyers ask for first",
-  "originTitle": "Grown, dug and pressed in Morocco",
+  "originTitle": "Formulated and packed in our Marrakech workshop",
   "originText": [
-   "Argan trees grow in the south-west. Ghassoul is dug in the Moulouya valley. Damask roses flower south of the High Atlas. Beldi soap needs olives, and olives grow almost everywhere.",
-   "We work with producers and cooperatives, then prepare the goods in Morocco for export. Not everything in the catalogue is Moroccan: jojoba and some essential oils come from elsewhere, and their pages say so."
+   "From pure Saharan blue nila and Atlas ghassoul clay to cold-pressed argan and prickly pear oils, every batch is blended, textured and tested in-house before export.",
+   "Our Blue Nila Face Mask is whipped in controlled batches for spa chains and private-label brands—available in 10 kg wholesale pails or filled into your own retail jars."
   ],
   "originLink": "About the company",
   "originCap": "Sorting argan nuts in a cooperative",
@@ -436,7 +436,7 @@
   ]
  ],
  "alt": {
-  "argan-nuts": "Argan nuts",
+  "argan-nuts": "Artisan cracking Moroccan argan nuts into kernels",
   "argan-kernels": "Hands holding argan kernels",
   "argan-fruit": "Green argan fruit on the branch",
   "argan-tree": "Goats in an argan tree",
@@ -451,15 +451,15 @@
   "prickly-pear-cut": "Whole and cut prickly pears",
   "prickly-pear-oil": "One-litre bottle of prickly pear seed oil",
   "prickly-pear-oil-light": "Bottle of prickly pear seed oil held to the light",
-  "ghassoul-powder": "Ghassoul powder beside its jar",
-  "black-soap": "Moroccan black soap in a brass bowl",
+  "ghassoul-powder": "Moroccan ghassoul rhassoul clay in natural stone chunks and fine powder",
+  "black-soap": "Traditional Moroccan black soap beldi paste texture",
   "black-soap-bowl": "Beldi soap paste with a wooden spatula",
   "black-soap-argan": "Jar of black soap with argan oil",
   "black-soap-argan-pail": "25 kg pail of black soap with argan oil",
   "black-soap-eucalyptus-pail": "25 kg pail of soap with eucalyptus",
   "black-soap-aker-pail": "25 kg pail of soap with aker fassi",
-  "roses": "Pink damask roses",
-  "rose-water": "Bottle of rose water with dried rosebuds",
+  "roses": "Dried Moroccan damask rose buds in bulk",
+  "rose-water": "Moroccan organic rose water spray bottles in 100 ml",
   "aker-fassi": "Red aker fassi powder",
   "aker-fassi-jar": "Jar and dish of aker fassi",
   "aker-lip-pot": "Clay pots glazed with aker fassi",
@@ -493,8 +493,10 @@
   "pallet": "Wrapped pallet ready for dispatch",
   "range-terrace": "Cream, rose water and oil on a terrace",
   "essential-oils": "Essential oil bottles with chamomile flowers",
-  "hero-nila": "Blue nila powder in a clay bowl",
-  "hero-aker": "Red aker fassi powder, close up",
-  "hero-sidr": "Green sidr powder with dried leaves"
+  "hero-nila": "Pure Moroccan blue nila indigo powder texture",
+  "hero-aker": "Red Moroccan aker fassi poppy powder, close up",
+  "hero-sidr": "Fine green Moroccan sidr jujube leaf powder",
+  "argan-oil-bottles": "Organic Moroccan argan oil wholesale 250 ml bottles",
+  "prickly-pear-bottles": "Moroccan prickly pear seed oil wholesale 1 L and 250 ml bottles"
  }
 }
